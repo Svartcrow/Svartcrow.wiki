@@ -1,0 +1,25 @@
+Actualización del estado de los miembros de la banda:
+Lightnnings:
+1
+2
+3
+Alajin:
+1
+2
+3
+Kamiicace:
+1
+2
+3
+Ysablue:
+1
+2
+3
+Guille:
+1
+2
+3
+Khaxx:
+1
+2
+3
